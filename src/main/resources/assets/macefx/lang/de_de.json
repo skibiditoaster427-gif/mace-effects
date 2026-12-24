@@ -1,0 +1,15 @@
+{
+  "macefx.title": "Mace-Effekte",
+  "key.macefx.menu": "Effektmenü öffnen",
+  "key.category.macefx.main": "Mace-Effekte",
+  "macefx.effect.off": "Aus",
+  "macefx.effect.fire": "Flammen",
+  "macefx.effect.lightning": "Blitz",
+  "macefx.effect.frost": "Frost",
+  "macefx.effect.void": "Leere",
+  "macefx.effect.cherry": "Kirschblüte",
+  "macefx.effect.shockwave": "Schockwelle",
+  "macefx.intensity": "Intensität: %s",
+  "macefx.sound": "Sound: %s",
+  "macefx.smash_only": "Nur Smash: %s"
+}
